@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIVAFIT // PERFORMANCE SYSTEM</title>
+    <!-- Usando fonte inter para o brutalismo tipográfico -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV BAR - Minimal, fixed theme toggle -->
+    <nav class="system-nav">
+        <div class="logo">[V-FIT]</div>
+        <button id="theme-toggle" class="btn-raw" aria-label="Toggle theme">
+            LIGHT <span class="indicator"></span> DARK
+        </button>
+    </nav>
+
+    <!-- HERO SECTION - Asymmetric Tension, Massive Typography -->
+    <header class="hero-section reveal-zone">
+        <h1 class="glitch-title" data-text="PERFORMANCE">PERFORMANCE</h1>
+        <h1 class="glitch-title offset" data-text="IS NON">IS NON</h1>
+        <h1 class="glitch-title highlight" data-text="NEGOTIABLE">NEGOTIABLE</h1>
+        
+        <div class="hero-meta">
+            <p>SISTEMA DE TREINAMENTO ADAPTÁVEL. CONSTRUÍDO PARA RESULTADOS BRUTAIS E DESCULPAS ZERO.</p>
+            <a href="#programa-dinamico" class="btn-primary">INICIAR SEQUÊNCIA_</a>
+        </div>
+    </header>
+
+    <!-- FUNDAMENTOS - Geometric strict grid -->
+    <section id="fundamentos" class="protocol-section">
+        <h2 class="section-title reveal-zone">PROTOCOLOS_BASE</h2>
+        <div class="grid-strict">
+            <div class="card-raw reveal-zone" style="--delay: 1">
+                <span class="card-idx">01</span>
+                <h3>DISCIPLINA</h3>
+                <p>Consistência supera motivação. A rotina cria o resultado inevitável.</p>
+            </div>
+            <div class="card-raw reveal-zone" style="--delay: 2">
+                <span class="card-idx">02</span>
+                <h3>COMBUSTÍVEL</h3>
+                <p>Alimentação hiper-precisa com alto aproveitamento. Zero modismos.</p>
+            </div>
+            <div class="card-raw reveal-zone" style="--delay: 3">
+                <span class="card-idx">03</span>
+                <h3>HIDRATAÇÃO</h3>
+                <p>O volume ideal diário. O transporte de nutrientes em sua forma máxima.</p>
+            </div>
+            <div class="card-raw reveal-zone" style="--delay: 4">
+                <span class="card-idx">04</span>
+                <h3>RECUPERAÇÃO</h3>
+                <p>O campo de crescimento. Repouso não é fraqueza, é tática biológica.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMA DINÂMICO (TAB SYSTEM) -->
+    <section id="programa-dinamico" class="dynamic-section reveal-zone">
+        <h2 class="section-title">SELECIONE // O ALVO</h2>
+        
+        <div class="tab-controls">
+            <button class="tab-btn active" data-target="iniciantes">INICIANTES</button>
+            <button class="tab-btn" data-target="mulheres">MULHERES</button>
+            <button class="tab-btn" data-target="atletas">ATLETAS</button>
+            <button class="tab-btn" data-target="emagrecimento">DÉFICIT_CAL</button>
+            <button class="tab-btn" data-target="hipertrofia">MASSA_MUSC</button>
+        </div>
+
+        <div class="tab-content-wrapper">
+            <!-- INICIANTES -->
+            <div class="tab-panel active" id="pane-iniciantes">
+                <div class="data-row">
+                    <span class="fw-bold">FASE 1:</span> <p>Adaptação neural. 3X Treinos Básicos (20 min cardio).</p>
+                </div>
+                <div class="data-row">
+                    <span class="fw-bold">FASE 2:</span> <p>Incremento de cargas de +10% semanais com padrões de movimento limpos.</p>
+                </div>
+            </div>
+            
+            <!-- MULHERES (Foco estrutural comum: glúteos inferiores, core dinâmico, densidade óssea) -->
+            <div class="tab-panel" id="pane-mulheres">
+                <div class="data-row">
+                    <span class="fw-bold">FOCO MECÂNICO:</span> <p>Fortalecimento pélvico/lombar, densidade óssea, tônus do core.</p>
+                </div>
+                <div class="data-row">
+                    <span class="fw-bold">EXECUÇÃO:</span> <p>Cargas moderadas a altas. Prioridade em movimentos compostos (Terra, Agachamento).</p>
+                </div>
+            </div>
+
+            <!-- ATLETAS -->
+            <div class="tab-panel" id="pane-atletas">
+                <div class="data-row">
+                    <span class="fw-bold">MÉTODO:</span> <p>Pliometria, treinamento neural explosivo e VBT (Velocity Based Training).</p>
+                </div>
+                <div class="data-row">
+                    <span class="fw-bold">MACROS:</span> <p>Ciclagem de carboidratos baseada nos picos de performance da semana.</p>
+                </div>
+            </div>
+
+            <!-- EMAGRECIMENTO (DÉFICIT_CAL) -->
+            <div class="tab-panel" id="pane-emagrecimento">
+                <div class="data-row">
+                    <span class="fw-bold">ESTRATÉGIA:</span> <p>Déficit calórico calculado (Max -500kcal) + Treino Ressistido (+HIIT eventual).</p>
+                </div>
+                <div class="data-row">
+                    <span class="fw-bold">ALERTA:</span> <p>Cardio sozinho deprime o trofismo muscular; O peso (ferro) queima mais gordura a longo prazo.</p>
+                </div>
+            </div>
+
+            <!-- HIPERTROFIA -->
+            <div class="tab-panel" id="pane-hipertrofia">
+                <div class="data-row">
+                    <span class="fw-bold">VARIÁVEIS:</span> <p>Sobrecarga Progressiva + Volume adequado. Falha e Repetições na Reserva (RIR de 1-2).</p>
+                </div>
+                <div class="data-row">
+                    <span class="fw-bold">SÍNTESE:</span> <p>Superávit limpo de kcal (+300). Carga de proteína superior a 2g/kg (peso corporal).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION FINAL -->
+    <section class="final-cta reveal-zone">
+        <h2>EXECUÇÃO. ZERO. PARALISIA.</h2>
+        <a href="#" class="btn-primary huge">INGRESSAR NO SISTEMA_</a>
+    </section>
+
+    <footer class="system-footer">
+        <div class="footer-data">VIVAFIT [SYS_VER. 2026.01]</div>
+        <div class="footer-data">ALL PROTOCOLS ACTIVE.</div>
+    </footer>
+
+    <!-- INTERACTIVITY -->
+    <script src="script.js"></script>
+
+</body>
+</html>
